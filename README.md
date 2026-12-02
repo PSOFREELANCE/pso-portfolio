@@ -14,7 +14,7 @@ Pure **HTML5 + CSS3 + Vanilla JavaScript** — no frameworks, no build tools, no
 ## Live Demo
 
 - **【entity-GitHub¦canonical_name=GitHub】 Pages:** https://psofreelance.github.io/pso-portfolio/
-- **Vercel:** https://pso-portfolio.vercel.app
+- **Vercel:** https://pso-portfolio-vivid.vercel.app
 
 > After your Vercel deploy, replace the Vercel link above with your real Vercel URL.
 
